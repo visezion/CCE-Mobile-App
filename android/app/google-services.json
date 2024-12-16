@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "171628280676",
+    "project_id": "crepa-1b31e",
+    "storage_bucket": "crepa-1b31e.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:171628280676:android:e144ca977b6f98ab125871",
+        "android_client_info": {
+          "package_name": "app.cce.academy"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA9Lz-rGNUVWnb0CaanVL369JR60Ul9_jw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
